@@ -12,25 +12,26 @@
   const t0 = 150;
 
 
-  /* Giro inicial de la escultura y respuesta al cursor */
+  /* El isotipo se abre y se ensambla al entrar en pantalla */
   const escena = $1(".cubo-escena");
   if (escena) {
     const marco = $1(".cubo-marco", escena);
     const inclinacion = $1(".cubo-inclinacion", escena);
     const reducir = matchMedia("(prefers-reduced-motion: reduce)");
-    const giro = {angulo:-32};
-    const actualizarGiro = () => marco.style.setProperty("--cubo-giro", giro.angulo + "deg");
+    const logo = {angulo:-45,apertura:0};
 
+    const dibujar = () => {
+      marco.style.setProperty("--cubo-giro", logo.angulo + "deg");
+      escena.style.setProperty("--cubo-apertura", logo.apertura);
+    };
     const observador = new IntersectionObserver(([entrada]) => {
       if (!entrada.isIntersecting) return;
       observador.disconnect();
       if (reducir.matches) return;
-      animate(giro, {
-        angulo:[-112,-32],
-        duration:4400,
-        ease:"out(2)",
-        onUpdate:actualizarGiro
-      });
+      const entradaLogo = createTimeline({onUpdate:dibujar});
+      entradaLogo
+        .add(logo, {apertura:[.72,0],duration:1650,ease:"inOut(3)"}, 0)
+        .add(logo, {angulo:[-71,-45],duration:2100,ease:"out(3)"}, 0);
     }, {threshold:.35});
     observador.observe(escena);
 
@@ -42,8 +43,8 @@
       escena.addEventListener("pointermove", evento => {
         if (reducir.matches) return;
         const rect = escena.getBoundingClientRect();
-        orientar((.5 - (evento.clientY - rect.top) / rect.height) * 15,
-          ((evento.clientX - rect.left) / rect.width - .5) * 20);
+        orientar((.5 - (evento.clientY - rect.top) / rect.height) * 14,
+          ((evento.clientX - rect.left) / rect.width - .5) * 18);
       });
       escena.addEventListener("pointerleave", () => orientar(0, 0));
     }

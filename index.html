@@ -17,7 +17,7 @@ if(!matchMedia('(prefers-reduced-motion:reduce)').matches){document.documentElem
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="css/style.css?v=bd6f41ab09">
+<link rel="stylesheet" href="css/style.css?v=bcbc05551c">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -90,18 +90,68 @@ if(!matchMedia('(prefers-reduced-motion:reduce)').matches){document.documentElem
         <div class="cubo-suelo"></div>
         <div class="cubo-inclinacion">
           <div class="cubo-marco">
-            <span class="cubo-cara cubo-frente"></span>
-            <span class="cubo-cara cubo-derecha"></span>
-            <span class="cubo-cara cubo-atras"></span>
-            <span class="cubo-cara cubo-izquierda"></span>
-            <span class="cubo-cara cubo-arriba"></span>
-            <span class="cubo-cara cubo-abajo"></span>
-            <div class="cubo-nucleo">
-              <span class="cubo-cara cubo-frente"></span>
-              <span class="cubo-cara cubo-derecha"></span>
+            <div class="cubo-pieza" style="--pieza-x:-1;--pieza-y:-1;--pieza-z:-1">
+              <span class="cubo-cara cubo-frente cubo-cara-interior"></span>
+              <span class="cubo-cara cubo-derecha cubo-cara-interior"></span>
               <span class="cubo-cara cubo-atras"></span>
               <span class="cubo-cara cubo-izquierda"></span>
               <span class="cubo-cara cubo-arriba"></span>
+              <span class="cubo-cara cubo-abajo cubo-cara-interior"></span>
+            </div>
+            <div class="cubo-pieza" style="--pieza-x:1;--pieza-y:-1;--pieza-z:-1">
+              <span class="cubo-cara cubo-frente cubo-cara-interior"></span>
+              <span class="cubo-cara cubo-derecha"></span>
+              <span class="cubo-cara cubo-atras"></span>
+              <span class="cubo-cara cubo-izquierda cubo-cara-interior"></span>
+              <span class="cubo-cara cubo-arriba"></span>
+              <span class="cubo-cara cubo-abajo cubo-cara-interior"></span>
+            </div>
+            <div class="cubo-pieza" style="--pieza-x:-1;--pieza-y:-1;--pieza-z:1">
+              <span class="cubo-cara cubo-frente"></span>
+              <span class="cubo-cara cubo-derecha cubo-cara-interior"></span>
+              <span class="cubo-cara cubo-atras cubo-cara-interior"></span>
+              <span class="cubo-cara cubo-izquierda"></span>
+              <span class="cubo-cara cubo-arriba"></span>
+              <span class="cubo-cara cubo-abajo cubo-cara-interior"></span>
+            </div>
+            <div class="cubo-pieza cubo-pieza-naranja" style="--pieza-x:1;--pieza-y:-1;--pieza-z:1">
+              <span class="cubo-cara cubo-frente"></span>
+              <span class="cubo-cara cubo-derecha"></span>
+              <span class="cubo-cara cubo-atras cubo-cara-interior"></span>
+              <span class="cubo-cara cubo-izquierda cubo-cara-interior"></span>
+              <span class="cubo-cara cubo-arriba"></span>
+              <span class="cubo-cara cubo-abajo cubo-cara-interior"></span>
+            </div>
+            <div class="cubo-pieza" style="--pieza-x:-1;--pieza-y:1;--pieza-z:-1">
+              <span class="cubo-cara cubo-frente cubo-cara-interior"></span>
+              <span class="cubo-cara cubo-derecha cubo-cara-interior"></span>
+              <span class="cubo-cara cubo-atras"></span>
+              <span class="cubo-cara cubo-izquierda"></span>
+              <span class="cubo-cara cubo-arriba cubo-cara-interior"></span>
+              <span class="cubo-cara cubo-abajo"></span>
+            </div>
+            <div class="cubo-pieza" style="--pieza-x:1;--pieza-y:1;--pieza-z:-1">
+              <span class="cubo-cara cubo-frente cubo-cara-interior"></span>
+              <span class="cubo-cara cubo-derecha"></span>
+              <span class="cubo-cara cubo-atras"></span>
+              <span class="cubo-cara cubo-izquierda cubo-cara-interior"></span>
+              <span class="cubo-cara cubo-arriba cubo-cara-interior"></span>
+              <span class="cubo-cara cubo-abajo"></span>
+            </div>
+            <div class="cubo-pieza" style="--pieza-x:-1;--pieza-y:1;--pieza-z:1">
+              <span class="cubo-cara cubo-frente"></span>
+              <span class="cubo-cara cubo-derecha cubo-cara-interior"></span>
+              <span class="cubo-cara cubo-atras cubo-cara-interior"></span>
+              <span class="cubo-cara cubo-izquierda"></span>
+              <span class="cubo-cara cubo-arriba cubo-cara-interior"></span>
+              <span class="cubo-cara cubo-abajo"></span>
+            </div>
+            <div class="cubo-pieza" style="--pieza-x:1;--pieza-y:1;--pieza-z:1">
+              <span class="cubo-cara cubo-frente"></span>
+              <span class="cubo-cara cubo-derecha"></span>
+              <span class="cubo-cara cubo-atras cubo-cara-interior"></span>
+              <span class="cubo-cara cubo-izquierda cubo-cara-interior"></span>
+              <span class="cubo-cara cubo-arriba cubo-cara-interior"></span>
               <span class="cubo-cara cubo-abajo"></span>
             </div>
           </div>
@@ -276,6 +326,6 @@ if(!matchMedia('(prefers-reduced-motion:reduce)').matches){document.documentElem
 
 <script src="js/anime.min.js"></script>
 <script src="js/app.js?v=1597af5405"></script>
-<script src="js/fx.js?v=ef548f9c86"></script>
+<script src="js/fx.js?v=ae2eac7515"></script>
 </body>
 </html>
