@@ -120,10 +120,6 @@ main,footer,header{position:relative;z-index:2}
 .scrollh svg{animation:flo 2.2s ease-in-out infinite}@keyframes flo{50%{transform:translateY(6px)}}
 @media(max-width:960px){.hero .gr{grid-template-columns:1fr;gap:44px}.win{max-width:560px}.scrollh{display:none}.hero{min-height:auto;padding-bottom:40px}}
 
-/* ---------- Cinta de tecnologías ---------- */
-.marq{border-block:1px solid var(--border-soft);overflow:hidden;white-space:nowrap;padding-block:18px;background:var(--bg-soft);position:relative;z-index:2}
-.marq .tr{display:inline-flex;gap:44px;padding-right:44px;font:500 15px var(--f-mono);color:var(--t3)}
-.marq span::before{content:'/ ';color:var(--ac)}
 
 /* ---------- Servicios ---------- */
 .sg{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}

@@ -33,9 +33,6 @@
     els.forEach(el => io.observe(el));
   });
 
-  /* --- Cinta de tecnologías --- */
-  seguro(() => $$(".marq .tr").forEach(p => { p.innerHTML += p.innerHTML; animate(p,{x:["0%","-50%"],duration:40000,ease:"linear",loop:true}); }));
-
   /* --- Tarjetas de servicio: inclinación 3D con brillo --- */
   if(fino) seguro(() => $$(".svc").forEach(c => {
     c.addEventListener("pointermove",e => {
