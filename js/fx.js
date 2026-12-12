@@ -12,29 +12,41 @@
   const t0 = 150;
 
 
-  /* --- Recorrido de la automatización en portada --- */
-  const flujo = $1(".flujo");
-  if (flujo) {
-    const riel = $1(".flujo-riel i", flujo);
-    const nodos = $$(".flujo-nodo", flujo);
-    const fichas = $$(".flujo-pasos li div", flujo);
-    let recorrido;
-    window.fxFlujo = () => seguro(() => {
-      if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-      recorrido?.revert();
-      recorrido = createTimeline({defaults:{ease:"outCubic"}});
-      recorrido
-        .add(riel, {scaleY:[0,1],duration:640}, 0)
-        .add(fichas, {opacity:[.35,1],x:[10,0],delay:stagger(210),duration:330}, 0)
-        .add(nodos, {scale:[.75,1.25,1],delay:stagger(210),duration:320}, 0);
-    });
+  /* Giro inicial de la escultura y respuesta al cursor */
+  const escena = $1(".cubo-escena");
+  if (escena) {
+    const marco = $1(".cubo-marco", escena);
+    const inclinacion = $1(".cubo-inclinacion", escena);
+    const reducir = matchMedia("(prefers-reduced-motion: reduce)");
+    const giro = {angulo:-32};
+    const actualizarGiro = () => marco.style.setProperty("--cubo-giro", giro.angulo + "deg");
 
     const observador = new IntersectionObserver(([entrada]) => {
       if (!entrada.isIntersecting) return;
       observador.disconnect();
-      if (!recorrido) window.fxFlujo();
-    }, {threshold:.3});
-    observador.observe(flujo);
+      if (reducir.matches) return;
+      animate(giro, {
+        angulo:[-112,-32],
+        duration:4400,
+        ease:"out(2)",
+        onUpdate:actualizarGiro
+      });
+    }, {threshold:.35});
+    observador.observe(escena);
+
+    if (fino) {
+      const orientar = (x, y) => {
+        inclinacion.style.setProperty("--inclinacion-x", x + "deg");
+        inclinacion.style.setProperty("--inclinacion-y", y + "deg");
+      };
+      escena.addEventListener("pointermove", evento => {
+        if (reducir.matches) return;
+        const rect = escena.getBoundingClientRect();
+        orientar((.5 - (evento.clientY - rect.top) / rect.height) * 15,
+          ((evento.clientX - rect.left) / rect.width - .5) * 20);
+      });
+      escena.addEventListener("pointerleave", () => orientar(0, 0));
+    }
   }
 
   /* --- Aparición escalonada al hacer scroll --- */

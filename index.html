@@ -17,7 +17,7 @@ if(!matchMedia('(prefers-reduced-motion:reduce)').matches){document.documentElem
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="css/style.css?v=0bf86d5616">
+<link rel="stylesheet" href="css/style.css?v=bd6f41ab09">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -86,26 +86,27 @@ if(!matchMedia('(prefers-reduced-motion:reduce)').matches){document.documentElem
         </div>
       </div>
 
-      <section class="win flujo" aria-labelledby="flujo-titulo">
-        <div class="flujo-encabezado">
-          <h2 id="flujo-titulo">Así fluye una automatización</h2>
-          <span class="flujo-ejemplo">Ejemplo interactivo</span>
+      <div class="cubo-escena" aria-hidden="true">
+        <div class="cubo-suelo"></div>
+        <div class="cubo-inclinacion">
+          <div class="cubo-marco">
+            <span class="cubo-cara cubo-frente"></span>
+            <span class="cubo-cara cubo-derecha"></span>
+            <span class="cubo-cara cubo-atras"></span>
+            <span class="cubo-cara cubo-izquierda"></span>
+            <span class="cubo-cara cubo-arriba"></span>
+            <span class="cubo-cara cubo-abajo"></span>
+            <div class="cubo-nucleo">
+              <span class="cubo-cara cubo-frente"></span>
+              <span class="cubo-cara cubo-derecha"></span>
+              <span class="cubo-cara cubo-atras"></span>
+              <span class="cubo-cara cubo-izquierda"></span>
+              <span class="cubo-cara cubo-arriba"></span>
+              <span class="cubo-cara cubo-abajo"></span>
+            </div>
+          </div>
         </div>
-        <div class="flujo-opciones" role="group" aria-label="Proceso de ejemplo">
-          <button type="button" data-flujo="citas" aria-pressed="true">Citas</button>
-          <button type="button" data-flujo="pedidos" aria-pressed="false">Pedidos</button>
-          <button type="button" data-flujo="soporte" aria-pressed="false">Soporte</button>
-        </div>
-        <div class="flujo-mapa">
-          <ol class="flujo-pasos" id="flujo-pasos">
-            <li><span class="flujo-nodo" aria-hidden="true"></span><div><b>Solicitud recibida</b><small>El cliente elige un horario.</small></div></li>
-            <li><span class="flujo-nodo" aria-hidden="true"></span><div><b>Agenda actualizada</b><small>El horario queda reservado.</small></div></li>
-            <li><span class="flujo-nodo" aria-hidden="true"></span><div><b>Cita confirmada</b><small>El cliente recibe los detalles.</small></div></li>
-          </ol>
-          <div class="flujo-riel" aria-hidden="true"><i></i></div>
-        </div>
-        <p class="flujo-estado" id="flujo-estado" aria-live="polite">Resultado: agenda y cliente quedan al día.</p>
-      </section>
+      </div>
     </div>
     <a class="scrollh" href="#servicios" aria-label="Ir a servicios"><span>scroll</span><svg class="i" aria-hidden="true"><use href="#down"/></svg></a>
   </section>
@@ -274,7 +275,7 @@ if(!matchMedia('(prefers-reduced-motion:reduce)').matches){document.documentElem
 </div>
 
 <script src="js/anime.min.js"></script>
-<script src="js/app.js?v=2e9a086b54"></script>
-<script src="js/fx.js?v=7c83436f72"></script>
+<script src="js/app.js?v=1597af5405"></script>
+<script src="js/fx.js?v=ef548f9c86"></script>
 </body>
 </html>
