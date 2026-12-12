@@ -279,16 +279,16 @@ textarea{resize:vertical;min-height:86px}
 .cubo-escena::before{
   content:"";
   position:absolute;
-  inset:0 -6%;
-  background:radial-gradient(ellipse at 49% 41%,rgba(118,115,132,.20),transparent 63%),
-    radial-gradient(ellipse at 56% 62%,rgba(242,102,31,.19),transparent 68%);
+  inset:-8% -9%;
+  background:radial-gradient(ellipse closest-side at center,
+    rgba(146,53,22,.27) 0%,rgba(104,36,17,.11) 54%,transparent 100%);
   pointer-events:none;
 }
 .cubo-suelo{
   position:absolute;
   inset:auto 16% 7%;
   height:25%;
-  background:radial-gradient(ellipse,rgba(242,102,31,.25),transparent 68%);
+  background:radial-gradient(ellipse closest-side,rgba(174,54,19,.23),transparent 100%);
   transform:scaleY(.48);
   filter:blur(12px);
   pointer-events:none;
@@ -309,11 +309,11 @@ textarea{resize:vertical;min-height:86px}
 .cubo-pieza{
   position:absolute;
   inset:0;
-  --pieza-frente:linear-gradient(144deg,#34343c,#1d1e24 64%,#14151a);
-  --pieza-lateral:linear-gradient(151deg,#26272e,#15161b 65%,#0c0d11);
-  --pieza-superior:linear-gradient(133deg,#45454d,#28292f 52%,#1b1c22);
-  --pieza-borde:rgba(184,190,207,.32);
-  --pieza-reflejo:inset 0 1px rgba(244,247,255,.12),inset 1px 0 rgba(244,247,255,.06);
+  --pieza-frente:linear-gradient(150deg,#292321,#1b1919 58%,#141314);
+  --pieza-lateral:linear-gradient(150deg,#251c19,#181515 62%,#101011);
+  --pieza-superior:linear-gradient(132deg,#352922,#251e1b 58%,#1c1817);
+  --pieza-borde:rgba(114,68,47,.58);
+  --pieza-reflejo:inset 0 0 12px rgba(75,40,25,.10);
   transform:translate3d(
     calc(var(--pieza-x) * var(--cubo-separacion)),
     calc(var(--pieza-y) * var(--cubo-separacion)),
@@ -343,12 +343,12 @@ textarea{resize:vertical;min-height:86px}
 .cubo-arriba{transform:rotateX(90deg) translateZ(var(--cubo-profundidad));background:var(--pieza-superior)}
 .cubo-abajo{transform:rotateX(-90deg) translateZ(var(--cubo-profundidad))}
 .cubo-derecha,.cubo-izquierda{background:var(--pieza-lateral)}
-.cubo-cara-interior{background:#101015;border-color:rgba(122,119,135,.21);box-shadow:none}
+.cubo-cara-interior{background:#100e0e;border-color:rgba(77,49,38,.40);box-shadow:none}
 [data-theme="light"] .cubo-escena::before{
-  background:radial-gradient(ellipse at 50% 51%,rgba(242,102,31,.13),transparent 67%);
+  background:radial-gradient(ellipse closest-side at center,rgba(242,102,31,.08),transparent 100%);
 }
 [data-theme="light"] .cubo-pieza:not(.cubo-pieza-naranja){
-  --pieza-borde:rgba(30,31,38,.68);
+  --pieza-borde:rgba(37,28,26,.78);
 }
 @media(max-width:960px){
   .cubo-escena{--cubo-lado:clamp(70px,18vw,112px);inline-size:min(100%,460px);justify-self:center}
