@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contacto · Comedor Doña Chepita · Demo</title>
+<meta name="description" content="Horario, ubicación y contacto por WhatsApp del Comedor Doña Chepita (sitio de ejemplo).">
+<meta name="theme-color" content="#16143A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%23FFC72C'/%3E%3C/svg%3E">
+<script>if(!matchMedia('(prefers-reduced-motion:reduce)').matches){document.documentElement.classList.add('fx');setTimeout(function(){if(!window.__fxok)document.documentElement.classList.remove('fx')},3500)}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Permanent+Marker&family=Work+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contacto.html">
+<main id="main">
+<header class="pagina c-turq"><div class="wrap">
+  <span class="estado" id="estado"></span>
+  <h1 data-split style="margin-top:1rem">Dónde y cuándo</h1>
+  <p class="sub">Visítanos o escríbenos por WhatsApp. Respondemos en el horario de atención.</p>
+</div></header>
+
+<section class="blk c-maiz">
+  <div class="wrap cgrid">
+    <div style="display:grid;gap:1.6rem">
+      <div class="tablero" id="tablero" data-rv>
+        <div class="estado-g"><i></i><span id="sello-estado"></span></div>
+        <p id="sello-sub" style="margin:-.4rem 0 1rem;font-weight:700;color:#fff"></p>
+        <table id="tabla"></table>
+      </div>
+      <section class="caja" data-rv data-d=".1">
+        <h2>Escríbenos</h2>
+        <form id="form">
+          <label>Nombre<input name="nombre" autocomplete="name" required placeholder="Ej. Ana Pérez…"></label>
+          <label>Mensaje<textarea name="mensaje" rows="3" required placeholder="Ej. ¿Hacen pedidos para 20 personas?…"></textarea></label>
+          <button class="btn btn-chile mag" type="submit">Enviar por WhatsApp</button>
+          <p class="nota">Se abre WhatsApp con tu mensaje ya escrito.</p>
+        </form>
+      </section>
+    </div>
+    <section class="caja" data-rv data-d=".15">
+      <h2>Dónde estamos</h2>
+      <p style="margin-bottom:.9rem">Colonia Ejemplo, Calle Principal #123, San Salvador <small style="opacity:.7">(dirección ficticia)</small></p>
+      <iframe class="mapa" id="mapa" loading="lazy" title="Mapa de ubicación"></iframe>
+      <p style="margin-top:.9rem"><a href="https://maps.google.com/?q=San+Salvador,+El+Salvador" target="_blank" rel="noopener" style="font-weight:800">Cómo llegar ↗</a></p>
+    </section>
+  </div>
+</section>
+</main>
+<script src="js/anime.min.js"></script>
+<script src="js/app.js"></script>
+<script src="js/fx.js"></script>
+</body>
+</html>

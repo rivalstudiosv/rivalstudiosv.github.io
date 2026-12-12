@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reservar cita · Clínica Dental Sonrisa Sana · Demo</title>
+<meta name="description" content="Reserva tu cita dental eligiendo día y hora; se envía por WhatsApp (demo).">
+<meta name="theme-color" content="#FFC9A6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%231E4D43'/%3E%3C/svg%3E">
+<script>if(!matchMedia('(prefers-reduced-motion:reduce)').matches){document.documentElement.classList.add('fx');setTimeout(function(){if(!window.__fxok)document.documentElement.classList.remove('fx')},3500)}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400..700&family=Nunito:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="reservar.html">
+<main id="main">
+<div class="s-durazno" style="padding-bottom:5rem">
+  <header class="pagina"><div class="wrap">
+    <span class="estado" id="estado"></span>
+    <h1 data-split style="margin-top:1rem">Reserva tu cita</h1>
+    <p class="sub">Toma menos de un minuto. Te confirmamos por WhatsApp.</p>
+  </div></header>
+
+  <div class="wrap rgrid">
+    <form class="reserva" id="reserva" novalidate>
+      <div class="prog" id="prog" aria-hidden="true"><i></i><span class="t"><svg class="i" style="width:1.3em;height:1.3em"><use href="#tooth"/></svg></span></div>
+      <fieldset><legend>Servicio</legend><select id="servicio" aria-label="Servicio"></select></fieldset>
+      <fieldset><legend>Día</legend><div class="chp" id="dias" role="group" aria-label="Día de la cita"></div></fieldset>
+      <fieldset><legend>Hora</legend><div class="chp grid" id="horas" role="group" aria-label="Hora de la cita"></div></fieldset>
+      <fieldset><label class="l" for="nombre">Tu nombre</label><input id="nombre" name="nombre" autocomplete="name" placeholder="Ej. Ana Pérez…"></fieldset>
+      <a class="btn btn-wa" id="enviar" role="button" aria-disabled="true" target="_blank" rel="noopener"><svg class="i" aria-hidden="true" style="width:1.3em;height:1.3em"><use href="#wa"/></svg>Enviar solicitud por WhatsApp</a>
+      <p class="msg" id="msg" aria-live="polite"></p>
+    </form>
+
+    <aside class="lateral">
+      <div class="foto-l"><img src="img/espera.webp" alt="Sala de espera luminosa de la clínica" loading="lazy" width="800" height="936" style="object-position:50% 70%"></div>
+      <div class="caja" data-rv><h2>Horario</h2><table id="tabla"></table></div>
+    </aside>
+  </div>
+</div>
+</main>
+<script src="js/anime.min.js"></script>
+<script src="js/app.js"></script>
+<script src="js/fx.js"></script>
+</body>
+</html>

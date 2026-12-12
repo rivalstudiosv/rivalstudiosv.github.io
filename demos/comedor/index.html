@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Comedor Doña Chepita · Demo de página web</title>
+<meta name="description" content="Demo de sitio web para comedor: plato del día, menú, pedidos por WhatsApp, horario y ubicación.">
+<meta name="theme-color" content="#16143A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%23FFC72C'/%3E%3Ccircle cx='16' cy='16' r='14' fill='none' stroke='%2316143A' stroke-width='3'/%3E%3C/svg%3E">
+<script>if(!matchMedia('(prefers-reduced-motion:reduce)').matches){document.documentElement.classList.add('fx');setTimeout(function(){if(!window.__fxok)document.documentElement.classList.remove('fx')},3500)}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Permanent+Marker&family=Work+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="preload" as="image" href="img/pupusas.webp" fetchpriority="high">
+</head>
+<body data-page="index.html">
+<main id="main">
+
+<header class="hero c-maiz">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="estado" id="estado"></span><br>
+      <span class="marker">¡Hoy hay comida casera!</span>
+      <h1 data-split>Del <span class="r">comal</span> a tu mesa.</h1>
+      <p class="lead">Pupusas hechas al momento, almuerzos y desayunos de todos los días. Arma tu pedido y mándalo por WhatsApp.</p>
+      <div class="cta-row">
+        <a class="btn btn-chile mag" href="menu.html">Ver el menú</a>
+        <a class="btn mag" href="contacto.html">Horario y ubicación</a>
+      </div>
+    </div>
+    <div class="escena">
+      <div class="tilt"><div class="stk redondo"><img src="img/pupusas.webp" alt="Cocinera preparando pupusas en el comal" width="1200" height="754" fetchpriority="high"></div></div>
+      <div class="burst-wrap"><div class="burst" aria-live="polite"><div id="plato"></div></div></div>
+      <span class="nota-a marker" aria-hidden="true">¡recién salidas!</span>
+    </div>
+  </div>
+</header>
+
+<div class="cintas" aria-hidden="true">
+  <div class="cinta a"><div class="pista"><span>Pupusas</span><span>Almuerzos</span><span>Desayunos</span><span>Frescos naturales</span><span>Hecho al momento</span><span>Comida casera</span></div></div>
+  <div class="cinta b"><div class="pista"><span>Del comal a tu mesa</span><span>Pide por WhatsApp</span><span>Abierto de lunes a sábado</span><span>Curtido de la casa</span><span>Del comal a tu mesa</span></div></div>
+</div>
+
+<section class="blk c-turq" id="menu-hoy">
+  <div class="wrap">
+    <div class="cab-fila">
+      <div><h2 class="t-big" data-split>El menú de hoy</h2><p class="sub marker" style="font-size:1.3rem">Arrastra y agrega lo que se te antoje</p></div>
+      <div class="flechas">
+        <button class="flecha" type="button" data-rail="-1" aria-label="Anterior"><svg class="i" aria-hidden="true"><use href="#izq"/></svg></button>
+        <button class="flecha" type="button" data-rail="1" aria-label="Siguiente"><svg class="i" aria-hidden="true"><use href="#der"/></svg></button>
+      </div>
+    </div>
+    <div class="rail" id="rail" tabindex="0" aria-label="Platillos del menú"></div>
+    <p style="margin-top:.6rem"><a class="btn btn-ink mag" href="menu.html">Ver el menú completo</a></p>
+  </div>
+</section>
+
+<section class="blk c-chile">
+  <div class="wrap">
+    <h2 class="t-big" data-split>Pedir es así de fácil</h2>
+    <p class="sub">Sin llamadas ni aplicaciones. Todo por WhatsApp.</p>
+    <div class="ruta">
+      <svg class="camino" aria-hidden="true"></svg>
+      <div class="pasos">
+        <div class="paso" data-rv data-r="-4"><div class="n">1</div><h3>Arma tu pedido</h3><p>Elige tus platillos y ajusta las cantidades. El total se calcula solo.</p></div>
+        <div class="paso" data-rv data-d=".12" data-r="3"><div class="n">2</div><h3>Envíalo por WhatsApp</h3><p>Un toque y se abre el chat con tu pedido ya escrito.</p></div>
+        <div class="paso" data-rv data-d=".24" data-r="-3"><div class="n">3</div><h3>Te confirmamos</h3><p>Te respondemos con el tiempo de preparación. Pasas por él o comes aquí.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="blk c-rosa">
+  <div class="wrap split">
+    <div class="collage" aria-label="Fotos que puedes arrastrar">
+      <span class="marker">¡arrástralas!</span>
+      <div class="stk s1"><img src="img/pupusas.webp" alt="Pupusas en el comal" loading="lazy" width="1200" height="754" draggable="false"></div>
+      <div class="stk s2"><img src="img/curtido.webp" alt="Curtido y salsa" loading="lazy" width="1100" height="733" draggable="false"></div>
+      <div class="stk s3"><img src="img/sopa.webp" alt="Sopa de mariscos" loading="lazy" width="800" height="1200" draggable="false"></div>
+    </div>
+    <div data-rv>
+      <h2 class="t-big">El curtido nunca falta</h2>
+      <p class="sub">Repollo, zanahoria y cebolla en vinagre, preparados cada mañana para acompañar tus pupusas y tu almuerzo.</p>
+      <div class="cta-row"><a class="btn btn-ink mag" href="nosotros.html">Conoce la cocina</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="blk c-verde">
+  <div class="wrap split">
+    <div data-rv>
+      <h2 class="t-big">Abiertos casi todo el día</h2>
+      <p class="sub">Desde el desayuno hasta la cena temprano. Cerramos los domingos para descansar.</p>
+      <p style="margin-top:1.2rem;font-weight:700">Colonia Ejemplo, Calle Principal #123, San Salvador <small>(dirección ficticia)</small></p>
+      <div class="cta-row"><a class="btn btn-maiz mag" href="contacto.html">Cómo llegar</a></div>
+    </div>
+    <div class="tablero" id="tablero" data-rv data-d=".1">
+      <div class="estado-g"><i></i><span id="sello-estado"></span></div>
+      <p id="sello-sub" style="margin:-.4rem 0 1rem;font-weight:700;color:#fff"></p>
+      <table id="tabla"></table>
+    </div>
+  </div>
+</section>
+
+<section class="blk c-maiz banda">
+  <div class="wrap"><h2 data-split>¿Hambre? Arma tu pedido.</h2><a class="btn btn-chile mag" href="menu.html">Ir al menú</a></div>
+</section>
+</main>
+
+<script src="js/anime.min.js"></script>
+<script src="js/app.js"></script>
+<script src="js/fx.js"></script>
+</body>
+</html>

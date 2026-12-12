@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clínica Dental Sonrisa Sana · Demo de página web</title>
+<meta name="description" content="Demo de sitio web para clínica dental: servicios con precios, reserva de citas por WhatsApp, horario y ubicación.">
+<meta name="theme-color" content="#DDEFD6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%231E4D43'/%3E%3Cpath d='M9 12c0-3 3-4 7-2 4-2 7-1 7 2 0 4-2 5-2 9-1 3-3 3-3 0-1-2-4-2-4 0-1 3-3 3-3 0 0-4-2-5-2-9Z' fill='%23FFD66B'/%3E%3C/svg%3E">
+<script>if(!matchMedia('(prefers-reduced-motion:reduce)').matches){document.documentElement.classList.add('fx');setTimeout(function(){if(!window.__fxok)document.documentElement.classList.remove('fx')},3500)}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400..700&family=Nunito:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="preload" as="image" href="img/consulta.webp" fetchpriority="high">
+</head>
+<body data-page="index.html">
+<main id="main">
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="estado" id="estado"></span>
+      <h1 data-split>Sonríe <span class="c">sin prisa.</span></h1>
+      <p class="lead" data-rv data-d=".5">Elige el día y la hora que te convienen. Te respondemos por WhatsApp para confirmar tu cita, sin llamadas ni esperas.</p>
+      <div class="cta-row" data-rv data-d=".65">
+        <a class="btn mag" href="reservar.html">Reservar cita</a>
+        <a class="btn btn-blanco mag" href="servicios.html">Ver servicios</a>
+      </div>
+    </div>
+    <div class="comp">
+      <svg class="chispa s1" aria-hidden="true"><use href="#star"/></svg><svg class="chispa s2" aria-hidden="true"><use href="#star"/></svg>
+      <div class="blob"><img src="img/consulta.webp" alt="Dentista conversando con una paciente en el consultorio" width="1200" height="900" fetchpriority="high"></div>
+      <div class="moneda"><img src="img/cuidado.webp" alt="Revisión dental con espejo" width="1000" height="750"></div>
+      <div class="burb b1" id="libre" aria-live="polite"></div>
+      <div class="burb b2"><svg class="i" aria-hidden="true"><use href="#wa"/></svg><span><b>Confirmación</b>por WhatsApp</span></div>
+    </div>
+  </div>
+  <svg class="ola" style="background:var(--menta)" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path fill="#F6DFBC" d="M0 50C200 90 420 0 720 42S1220 84 1440 30V90H0Z"/></svg>
+</header>
+
+<div class="pildoras" aria-hidden="true"><div class="pista"><span>Limpieza dental</span><span>Blanqueamiento</span><span>Resinas</span><span>Ortodoncia</span><span>Valoración</span><span>Extracciones</span><span>Limpieza dental</span></div></div>
+
+<section class="sec s-arena" id="servicios" style="padding-top:3rem">
+  <div class="wrap">
+    <div style="margin-bottom:2.5rem">
+      <h2 class="t-xl" data-split>Lo que hacemos</h2>
+      <p class="sub" data-rv>Precios de ejemplo, “desde”. Toca un servicio para reservarlo.</p>
+    </div>
+    <div id="idx"></div>
+    <p style="margin-top:2.4rem" data-rv><a class="btn btn-bosque mag" href="servicios.html">Ver todos los servicios</a></p>
+  </div>
+</section>
+<svg class="ola" style="background:var(--arena)" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path fill="#1E4D43" d="M0 40C260 -5 520 85 800 45S1240 5 1440 50V90H0Z"/></svg>
+
+<section class="sec s-bosque" style="padding-top:2rem">
+  <div class="wrap">
+    <h2 class="t-xl" data-split>Tu cita en tres pasos</h2>
+    <p class="sub" data-rv>Sin registrarte ni crear cuenta.</p>
+    <div class="camino">
+      <svg class="ruta" aria-hidden="true"></svg>
+      <div class="pasos">
+        <div class="paso" data-rv data-r="-4"><div class="n">1</div><h3>Elige día y hora</h3><p>Solo se muestran los horarios en que la clínica atiende.</p></div>
+        <div class="paso" data-rv data-d=".12"><div class="n">2</div><h3>Envía la solicitud</h3><p>Se abre WhatsApp con tu mensaje ya escrito. Solo tocas enviar.</p></div>
+        <div class="paso" data-rv data-d=".24"><div class="n">3</div><h3>Te confirmamos</h3><p>La clínica te responde en el mismo chat y la cita queda reservada.</p></div>
+      </div>
+    </div>
+    <p style="margin-top:3rem" data-rv><a class="btn btn-sol mag" href="reservar.html">Reservar cita</a></p>
+  </div>
+</section>
+<svg class="ola" style="background:var(--bosque)" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path fill="#FFC9A6" d="M0 50C240 90 480 0 760 40S1220 80 1440 25V90H0Z"/></svg>
+
+<section class="sec s-durazno" style="padding-top:2rem">
+  <div class="wrap">
+    <h2 class="t-l" data-split style="text-align:center;margin-bottom:2.5rem">Así te cuidamos</h2>
+    <div class="burbujas">
+      <div class="burbuja" data-rv><div><h3>Sin llamadas</h3><p>Reservas desde el celular, a cualquier hora.</p></div></div>
+      <div class="burbuja" data-rv data-d=".12"><div><h3>Precios claros</h3><p>Sabes cuánto cuesta antes de sentarte en el sillón.</p></div></div>
+      <div class="burbuja" data-rv data-d=".24"><div><h3>Respuesta directa</h3><p>Confirmamos por WhatsApp, en el mismo chat.</p></div></div>
+    </div>
+  </div>
+</section>
+<svg class="ola" style="background:var(--durazno)" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path fill="#B9D4B0" d="M0 35C220 85 500 0 780 45S1230 90 1440 40V90H0Z"/></svg>
+
+<section class="sec s-salvia" style="padding-top:2rem">
+  <div class="wrap" style="max-width:900px">
+    <h2 class="t-l" data-split style="margin-bottom:2rem">Preguntas frecuentes</h2>
+    <details data-rv><summary>¿Cómo sé que mi cita está confirmada?</summary><p>Al enviar la solicitud se abre WhatsApp con tu mensaje listo. La cita queda confirmada cuando la clínica te responde ahí.</p></details>
+    <details data-rv><summary>¿Puedo cambiar o cancelar mi cita?</summary><p>Sí. Escríbenos por el mismo chat de WhatsApp y la movemos a otro día y hora.</p></details>
+    <details data-rv><summary>¿Cuánto cuesta la primera consulta?</summary><p>La consulta y valoración tiene el precio indicado en servicios. Si necesitas un tratamiento, te damos el costo antes de empezar.</p></details>
+    <details data-rv><summary>¿Qué formas de pago aceptan?</summary><p>Efectivo y tarjeta. (Texto de ejemplo: aquí va lo que ofrece la clínica real.)</p></details>
+  </div>
+</section>
+<svg class="ola" style="background:var(--salvia)" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path fill="#FFD66B" d="M0 45C250 0 520 90 790 42S1240 -5 1440 45V90H0Z"/></svg>
+
+<section class="sec s-sol cta-final" style="padding-top:2rem">
+  <div class="wrap" style="position:relative"><h2 data-split>Tu próxima cita, a un toque.</h2><a class="btn btn-bosque mag" href="reservar.html">Reservar ahora</a></div>
+</section>
+</main>
+<script src="js/anime.min.js"></script>
+<script src="js/app.js"></script>
+<script src="js/fx.js"></script>
+</body>
+</html>
