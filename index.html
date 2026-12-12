@@ -86,14 +86,26 @@ if(!matchMedia('(prefers-reduced-motion:reduce)').matches){document.documentElem
         </div>
       </div>
 
-      <div class="win hero-demo">
-        <img src="demos/clinica/img/consultorio.webp" alt="Consultorio de la demo dental" width="800" height="450">
-        <div class="hero-demo-copy">
-          <h2>Demo de clínica dental</h2>
-          <p>Consulta los servicios y prueba cómo un paciente solicita cita desde el celular.</p>
-          <a class="btn ghost" href="demos/clinica/index.html">Abrir demo</a>
+      <section class="win flujo" aria-labelledby="flujo-titulo">
+        <div class="flujo-encabezado">
+          <h2 id="flujo-titulo">Así fluye una automatización</h2>
+          <span class="flujo-ejemplo">Ejemplo interactivo</span>
         </div>
-      </div>
+        <div class="flujo-opciones" role="group" aria-label="Proceso de ejemplo">
+          <button type="button" data-flujo="citas" aria-pressed="true">Citas</button>
+          <button type="button" data-flujo="pedidos" aria-pressed="false">Pedidos</button>
+          <button type="button" data-flujo="soporte" aria-pressed="false">Soporte</button>
+        </div>
+        <div class="flujo-mapa">
+          <ol class="flujo-pasos" id="flujo-pasos">
+            <li><span class="flujo-nodo" aria-hidden="true"></span><div><b>Solicitud recibida</b><small>El cliente elige un horario.</small></div></li>
+            <li><span class="flujo-nodo" aria-hidden="true"></span><div><b>Agenda actualizada</b><small>El horario queda reservado.</small></div></li>
+            <li><span class="flujo-nodo" aria-hidden="true"></span><div><b>Cita confirmada</b><small>El cliente recibe los detalles.</small></div></li>
+          </ol>
+          <div class="flujo-riel" aria-hidden="true"><i></i></div>
+        </div>
+        <p class="flujo-estado" id="flujo-estado" aria-live="polite">Resultado: agenda y cliente quedan al día.</p>
+      </section>
     </div>
     <a class="scrollh" href="#servicios" aria-label="Ir a servicios"><span>scroll</span><svg class="i" aria-hidden="true"><use href="#down"/></svg></a>
   </section>

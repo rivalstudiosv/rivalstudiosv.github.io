@@ -11,6 +11,32 @@
 
   const t0 = 150;
 
+
+  /* --- Recorrido de la automatización en portada --- */
+  const flujo = $1(".flujo");
+  if (flujo) {
+    const riel = $1(".flujo-riel i", flujo);
+    const nodos = $$(".flujo-nodo", flujo);
+    const fichas = $$(".flujo-pasos li div", flujo);
+    let recorrido;
+    window.fxFlujo = () => seguro(() => {
+      if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      recorrido?.revert();
+      recorrido = createTimeline({defaults:{ease:"outCubic"}});
+      recorrido
+        .add(riel, {scaleY:[0,1],duration:640}, 0)
+        .add(fichas, {opacity:[.35,1],x:[10,0],delay:stagger(210),duration:330}, 0)
+        .add(nodos, {scale:[.75,1.25,1],delay:stagger(210),duration:320}, 0);
+    });
+
+    const observador = new IntersectionObserver(([entrada]) => {
+      if (!entrada.isIntersecting) return;
+      observador.disconnect();
+      if (!recorrido) window.fxFlujo();
+    }, {threshold:.3});
+    observador.observe(flujo);
+  }
+
   /* --- Aparición escalonada al hacer scroll --- */
   seguro(() => {
     const io = new IntersectionObserver(es => es.forEach(en => {
